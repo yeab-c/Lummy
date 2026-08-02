@@ -12,20 +12,20 @@ export default function ConnectPlaylistPage() {
   return (
     <main className="min-h-screen bg-cream">
       {/* PAGE HEADER */}
-      <section className="section-light py-16 px-6">
+      <section className="section-light py-12 md:py-16 px-6">
         <div className="max-w-[600px] mx-auto text-center">
-          <h1 className="font-serif text-4xl md:text-5xl text-black mb-4">
+          <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl text-black mb-4">
             Connect your playlist
           </h1>
-          <p className="font-sans text-lg text-black/80">
+          <p className="font-sans text-base md:text-lg text-black/80">
             Link your Spotify account, then choose a playlist to analyze.
           </p>
         </div>
       </section>
 
       {/* MAIN CONTENT */}
-      <section className="py-12 px-6">
-        <div className="max-w-[600px] mx-auto flex flex-col gap-10">
+      <section className="py-8 md:py-12 px-6">
+        <div className="max-w-[600px] mx-auto flex flex-col gap-8 md:gap-10">
           
           {/* CONNECT SPOTIFY SECTION */}
           <div className="flex flex-col items-center gap-4">

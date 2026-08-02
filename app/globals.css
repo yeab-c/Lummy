@@ -115,3 +115,27 @@ input::placeholder,
 textarea::placeholder {
   color: #999;
 }
+
+/* Mobile improvements */
+@media (max-width: 768px) {
+  h1 {
+    line-height: 1.2;
+  }
+  
+  h2 {
+    line-height: 1.25;
+  }
+  
+  /* Better touch targets on mobile */
+  button, a {
+    min-height: 44px;
+  }
+}
+
+/* Prevent text size adjustment on orientation change */
+html {
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}

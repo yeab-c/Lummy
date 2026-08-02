@@ -23,16 +23,16 @@ export default function ContactPage() {
 
   return (
     <main className="min-h-screen bg-cream">
-      <section className="section-dark py-16 text-center">
+      <section className="section-dark py-12 md:py-16 text-center">
         <div className="max-w-[1200px] mx-auto px-6">
-          <h1 className="text-4xl md:text-5xl font-serif text-cream mb-4">Get in touch</h1>
-          <p className="text-lg text-cream opacity-90 max-w-[600px] mx-auto">
+          <h1 className="text-3xl md:text-4xl lg:text-5xl font-serif text-cream mb-4">Get in touch</h1>
+          <p className="text-base md:text-lg text-cream opacity-90 max-w-[600px] mx-auto">
             Questions, feedback, or just want to say hello.
           </p>
         </div>
       </section>
 
-      <section className="section-light py-20">
+      <section className="section-light py-12 md:py-20">
         <div className="max-w-[560px] mx-auto px-6">
           {submitted ? (
             <div className="text-center py-10">

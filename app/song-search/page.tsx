@@ -11,16 +11,16 @@ export default function SongSearchPage() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <section className="section-dark py-24 px-6 text-center text-cream flex-shrink-0">
+      <section className="section-dark py-16 md:py-24 px-6 text-center text-cream flex-shrink-0">
         <div className="max-w-[1200px] mx-auto">
-          <h1 className="text-4xl md:text-5xl font-serif mb-4 text-cream">Start from a song</h1>
-          <p className="text-lg opacity-80 max-w-2xl mx-auto font-sans text-cream">
+          <h1 className="text-3xl md:text-4xl lg:text-5xl font-serif mb-4 text-cream">Start from a song</h1>
+          <p className="text-base md:text-lg opacity-80 max-w-2xl mx-auto font-sans text-cream">
             Enter any track and we will find music that matches.
           </p>
         </div>
       </section>
 
-      <section className="section-light flex-grow py-12 px-6 flex flex-col items-center">
+      <section className="section-light flex-grow py-8 md:py-12 px-6 flex flex-col items-center">
         <div className="w-full max-w-[600px] flex flex-col items-center">
           
           <div className="w-full mb-8">
@@ -33,16 +33,18 @@ export default function SongSearchPage() {
             />
           </div>
 
-          <div className="flex flex-row gap-4 mb-12 w-full justify-center">
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-12 w-full">
             <Button
               variant={mode === 'playlist' ? 'primary' : 'secondary'}
               onClick={() => setMode('playlist')}
+              className="flex-1 justify-center"
             >
               Find similar songs
             </Button>
             <Button
               variant={mode === 'single' ? 'primary' : 'secondary'}
               onClick={() => setMode('single')}
+              className="flex-1 justify-center"
             >
               Find one similar song
             </Button>

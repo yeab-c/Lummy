@@ -21,14 +21,14 @@ export default function HomePage() {
           <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
             <Button
               variant="primary"
-              href="/connect-playlist"
+              href="/login?returnUrl=/connect-playlist"
               className="bg-cream text-black hover:bg-cream-dark border-cream"
             >
               Analyze a playlist
             </Button>
             <Button
               variant="secondary"
-              href="/song-search"
+              href="/login?returnUrl=/song-search"
               className="border-cream/30 text-cream hover:border-cream/60 hover:bg-cream/5"
             >
               Find a song
@@ -80,7 +80,7 @@ export default function HomePage() {
           </h2>
           <p className="text-black/60 mb-8">Start free. Upgrade when you want more.</p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button variant="primary" href="/connect-playlist">
+            <Button variant="primary" href="/login?returnUrl=/connect-playlist">
               Get started free
             </Button>
             <Button variant="secondary" href="/pricing">

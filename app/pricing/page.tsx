@@ -62,10 +62,10 @@ export default function PricingPage() {
   return (
     <main>
       {/* Header */}
-      <section className="section-dark py-20 md:py-28 px-6">
+      <section className="section-dark py-16 md:py-20 lg:py-28 px-6">
         <div className="max-w-[1200px] mx-auto text-center">
-          <h1 className="text-cream mb-4">Simple, honest pricing</h1>
-          <p className="text-cream/70 text-lg max-w-xl mx-auto">
+          <h1 className="text-cream mb-4 text-3xl md:text-4xl lg:text-5xl">Simple, honest pricing</h1>
+          <p className="text-cream/70 text-base md:text-lg max-w-xl mx-auto">
             Start discovering new music for free. Upgrade only when you want
             more.
           </p>
@@ -73,9 +73,9 @@ export default function PricingPage() {
       </section>
 
       {/* Pricing Cards */}
-      <section className="section-light py-20 md:py-28 px-6">
+      <section className="section-light py-16 md:py-20 lg:py-28 px-6">
         <div className="max-w-[1000px] mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 lg:gap-8">
             {plans.map((plan) => (
               <div
                 key={plan.name}
@@ -133,7 +133,7 @@ export default function PricingPage() {
 
                 <Button
                   variant={plan.featured ? "primary" : "secondary"}
-                  href={plan.href}
+                  href={`/login?returnUrl=${encodeURIComponent(plan.href)}`}
                   className="w-full justify-center"
                 >
                   {plan.cta}
