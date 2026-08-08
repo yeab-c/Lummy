@@ -1,6 +1,7 @@
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
+import pool from "./config/db.js";
 
 dotenv.config();
 
@@ -17,6 +18,15 @@ app.get("/", (req, res) => {
 });
 
 // Error handling middleware
+
+
+// test database connection
+app.get("/test-db", async (req, res) => {
+    console.log("Testing database connection...");
+    const result = await pool.query("SELECT current_database()");
+    console.log("end");
+    res.send(`The db name is ${result.rows[0].current_database}`);
+});
 
 
 // Start the server
