@@ -4,6 +4,7 @@ import dotenv from "dotenv";
 import pool from "./config/db.js";
 import userRoutes from "./routes/userRoutes.js"
 import playlistRoutes from "./routes/playlistRoutes.js"
+import songRoutes from "./routes/songRoutes.js"
 
 dotenv.config();
 
@@ -17,6 +18,7 @@ app.use(express.json());
 // Routes
 app.use("/api/v1", userRoutes);
 app.use("/api/v1", playlistRoutes);
+app.use("/api/v1", songRoutes);
 
 // Error handling middleware
 
