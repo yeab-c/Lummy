@@ -2,6 +2,7 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 import pool from "./config/db.js";
+import userRoutes from "./routes/userRoutes.js"
 
 dotenv.config();
 
@@ -13,9 +14,7 @@ app.use(cors());
 app.use(express.json());
 
 // Routes
-app.get("/", (req, res) => {
-    res.send("Hello World!");
-});
+app.use("/api/v1", userRoutes);
 
 // Error handling middleware
 
