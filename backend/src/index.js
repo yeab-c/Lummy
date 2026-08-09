@@ -3,6 +3,7 @@ import cors from "cors";
 import dotenv from "dotenv";
 import pool from "./config/db.js";
 import userRoutes from "./routes/userRoutes.js"
+import playlistRoutes from "./routes/playlistRoutes.js"
 
 dotenv.config();
 
@@ -15,6 +16,7 @@ app.use(express.json());
 
 // Routes
 app.use("/api/v1", userRoutes);
+app.use("/api/v1", playlistRoutes);
 
 // Error handling middleware
 
