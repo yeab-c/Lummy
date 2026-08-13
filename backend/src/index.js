@@ -2,6 +2,7 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 import pool from "./config/db.js";
+import errorHandler from "./middlewares/errorHandler.js";
 import userRoutes from "./routes/userRoutes.js"
 import playlistRoutes from "./routes/playlistRoutes.js"
 import songRoutes from "./routes/songRoutes.js"
@@ -21,7 +22,7 @@ app.use("/api/v1", playlistRoutes);
 app.use("/api/v1", songRoutes);
 
 // Error handling middleware
-
+app.use(errorHandler);
 
 // test database connection
 app.get("/test-db", async (req, res) => {
